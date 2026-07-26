@@ -1,0 +1,566 @@
+````markdown id="4fd827"
+# 🚀 Aptitude Day 28 – Pipes & Cisterns
+
+> 📌 Difficulty: Beginner → Intermediate
+>
+> 🎯 Topic: Pipes & Cisterns
+>
+> ⭐ Interview Importance: ⭐⭐⭐⭐☆
+>
+> ⏳ Revision Time: 25 Minutes
+>
+> 🔥 XP: 200
+
+---
+
+# 📚 What is Pipes & Cisterns?
+
+Pipes & Cisterns is an application of **Time & Work**.
+
+- A **filling pipe** adds water to a tank.
+- An **emptying pipe** removes water from a tank.
+
+We calculate:
+
+```text
+Net Work = Filling Work - Emptying Work
+```
+
+---
+
+# 🧠 Basic Formula
+
+## Filling Pipe
+
+If a pipe fills a tank in **x hours**:
+
+```text
+One-hour work
+
+=
+
+1/x
+```
+
+Example:
+
+```text
+Tank filled in 10 hours
+
+↓
+
+One-hour work = 1/10
+```
+
+---
+
+## Emptying Pipe
+
+If a pipe empties a tank in **x hours**:
+
+```text
+One-hour work
+
+=
+
+-1/x
+```
+
+Example:
+
+```text
+Tank emptied in 15 hours
+
+↓
+
+One-hour work = -1/15
+```
+
+Negative sign means:
+
+```text
+Water is being removed
+```
+
+---
+
+# 🧠 Memory Trick
+
+```text
+Filling Pipe
+
+↓
+
+Positive (+)
+
+━━━━━━━━━━━━━━
+
+Emptying Pipe
+
+↓
+
+Negative (-)
+```
+
+---
+
+# 📘 Example 1
+
+A pipe fills a tank in **6 hours**.
+
+Find one-hour work.
+
+```text
+One-hour work
+
+=
+
+1/6
+```
+
+---
+
+# 📘 Example 2
+
+A pipe empties a tank in **12 hours**.
+
+Find one-hour work.
+
+```text
+One-hour work
+
+=
+
+-1/12
+```
+
+---
+
+# 📘 Example 3
+
+A fills a tank in **8 hours**.
+
+B empties the tank in **12 hours**.
+
+Find the time taken together.
+
+### Step 1
+
+```text
+A = 1/8
+
+B = -1/12
+```
+
+---
+
+### Step 2
+
+LCM = 24
+
+```text
+1/8 - 1/12
+
+=
+
+3/24 - 2/24
+
+=
+
+1/24
+```
+
+---
+
+### Step 3
+
+Take reciprocal:
+
+```text
+Time
+
+=
+
+24 Hours
+```
+
+---
+
+# 📘 Example 4
+
+A fills a tank in **8 hours**.
+
+B fills the tank in **24 hours**.
+
+Find time together.
+
+### Step 1
+
+```text
+A = 1/8
+
+B = 1/24
+```
+
+---
+
+### Step 2
+
+LCM = 24
+
+```text
+1/8 + 1/24
+
+=
+
+3/24 + 1/24
+
+=
+
+4/24
+
+=
+
+1/6
+```
+
+---
+
+### Step 3
+
+Take reciprocal:
+
+```text
+Time
+
+=
+
+6 Hours
+```
+
+---
+
+# 📚 Formula Summary
+
+## Filling Pipe
+
+```text
+Work = +1/x
+```
+
+---
+
+## Emptying Pipe
+
+```text
+Work = -1/x
+```
+
+---
+
+## Net Work
+
+```text
+Net Work
+
+=
+
+Filling Work
+
+±
+
+Emptying Work
+```
+
+---
+
+## Time Required
+
+```text
+Time
+
+=
+
+1
+
+──────────
+
+Net Work
+```
+
+---
+
+# 🔍 Solved Questions
+
+## Question 1
+
+Pipe fills a tank in 10 hours.
+
+```text
+One-hour work
+
+=
+
+1/10
+```
+
+---
+
+## Question 2
+
+Pipe empties a tank in 15 hours.
+
+```text
+One-hour work
+
+=
+
+-1/15
+```
+
+---
+
+## Question 3
+
+A fills in 12 hours.
+
+B empties in 18 hours.
+
+### Step 1
+
+```text
+A = 1/12
+
+B = -1/18
+```
+
+### Step 2
+
+LCM = 36
+
+```text
+1/12 - 1/18
+
+=
+
+3/36 - 2/36
+
+=
+
+1/36
+```
+
+### Step 3
+
+```text
+Time
+
+=
+
+36 Hours
+```
+
+---
+
+## Question 4
+
+A fills in 8 hours.
+
+B fills in 24 hours.
+
+### Step 1
+
+```text
+A = 1/8
+
+B = 1/24
+```
+
+### Step 2
+
+```text
+3/24 + 1/24
+
+=
+
+4/24
+
+=
+
+1/6
+```
+
+### Step 3
+
+```text
+Time
+
+=
+
+6 Hours
+```
+
+---
+
+# ⚡ Shortcut
+
+```text
+Find One-Hour Work
+
+↓
+
+Add or Subtract
+
+↓
+
+Get Final Fraction
+
+↓
+
+Take Reciprocal
+
+↓
+
+Answer
+```
+
+---
+
+# ❌ Common Mistakes
+
+## Mistake 1
+
+Treating emptying pipe as positive.
+
+❌ Wrong
+
+```text
+1/10 + 1/15
+```
+
+✅ Correct
+
+```text
+1/10 - 1/15
+```
+
+---
+
+## Mistake 2
+
+Forgetting reciprocal.
+
+Example:
+
+```text
+Net Work = 1/24
+```
+
+❌ Wrong:
+
+```text
+1/24 Hours
+```
+
+✅ Correct:
+
+```text
+24 Hours
+```
+
+---
+
+# 🧠 Quick Revision
+
+```text
+Pipe Fills
+
+↓
+
++1/x
+
+━━━━━━━━━━━━━━
+
+Pipe Empties
+
+↓
+
+-1/x
+
+━━━━━━━━━━━━━━
+
+Add/Subtract
+
+━━━━━━━━━━━━━━
+
+Take Reciprocal
+
+━━━━━━━━━━━━━━
+
+Answer = Time
+```
+
+---
+
+# 🎯 Interview Questions
+
+## Q1
+
+If a pipe fills a tank in 20 hours, what is one-hour work?
+
+**Answer**
+
+```text
+1/20
+```
+
+---
+
+## Q2
+
+Why do we use negative signs for emptying pipes?
+
+**Answer**
+
+Because they remove water from the tank.
+
+---
+
+## Q3
+
+What is the final step in Pipes & Cisterns?
+
+**Answer**
+
+Take the reciprocal of net work.
+
+---
+
+# 🏁 Day 28 Summary
+
+✅ Filling Pipes
+
+✅ Emptying Pipes
+
+✅ Positive and Negative Work
+
+✅ LCM Method
+
+✅ Reciprocal Method
+
+✅ Solved Questions
+
+✅ Common Mistakes
+
+✅ Interview Questions
+
+---
+
+# 🏆 XP Earned
+
+```text
+🧮 Aptitude : 200 XP ✅
+
+🔥 Day 28 Aptitude Completed
+```
+````
