@@ -1,0 +1,365 @@
+# 🌈 Topic 4: Number System – HCF and LCM
+
+📚 **Placement Aptitude Preparation**
+
+🏆 **My practice score: 13/15**
+
+## 🔵 1. What is HCF?
+
+HCF stands for **Highest Common Factor**.
+
+It is the greatest number that divides two or more numbers exactly.
+
+It is also called GCD (Greatest Common Divisor).
+
+### Example: Find the HCF of 12 and 18.
+
+Factors of 12:
+
+1, 2, 3, 4, 6, 12
+
+Factors of 18:
+
+1, 2, 3, 6, 9, 18
+
+Common factors:
+
+1, 2, 3, 6
+
+The greatest common factor is 6.
+
+🟢 **HCF = 6**
+
+## 🟢 2. What is LCM?
+
+LCM stands for **Least Common Multiple**.
+
+It is the smallest positive number that is exactly divisible by two or more numbers.
+
+### Example: Find the LCM of 4 and 6.
+
+Multiples of 4:
+
+4, 8, 12, 16, 20, 24...
+
+Multiples of 6:
+
+6, 12, 18, 24...
+
+The smallest common multiple is 12.
+
+🟢 **LCM = 12**
+
+## 🟣 3. Difference Between HCF and LCM
+
+| HCF | LCM |
+|---|---|
+| Highest common factor | Lowest common multiple |
+| Greatest number that divides | Smallest number divisible by all |
+| Used in grouping and dividing problems | Used in repeating events |
+
+💡 Memory trick:
+
+- HCF → Greatest number that divides.
+- LCM → Smallest number that is divisible.
+
+## 🟠 4. Prime Factorisation Method
+
+### Rules
+
+🔵 For HCF:
+
+- Take only common prime factors.
+- Choose the smallest count of each common prime factor.
+
+🟢 For LCM:
+
+- Take all prime factors.
+- Choose the greatest count of each prime factor.
+
+### Example: Find HCF and LCM of 12 and 18.
+
+**Step 1: Prime factorisation**
+
+12 = 2 × 2 × 3
+
+18 = 2 × 3 × 3
+
+**Step 2: Find HCF**
+
+Common prime factors:
+
+2 and 3
+
+Take the common factors:
+
+HCF = 2 × 3
+
+🟢 **HCF = 6**
+
+**Step 3: Find LCM**
+
+Take the greatest number of appearances of each prime:
+
+- For 2, take two copies.
+- For 3, take two copies.
+
+LCM = 2 × 2 × 3 × 3
+
+= 4 × 9
+
+🟢 **LCM = 36**
+
+## 🟠 5. Important Formula: HCF × LCM
+
+For two positive integers:
+
+**HCF × LCM = First number × Second number**
+
+### Example: Find the LCM of 12 and 18 if their HCF is 6.
+
+Given:
+
+- First number = 12
+- Second number = 18
+- HCF = 6
+
+Formula:
+
+6 × LCM = 12 × 18
+
+6 × LCM = 216
+
+LCM = 216 ÷ 6
+
+🟢 **LCM = 36**
+
+⚠️ Important: This formula applies directly to two positive integers.
+
+## 🟣 6. Co-prime Numbers
+
+Two numbers are co-prime if their HCF is 1.
+
+### Example: 8 and 15
+
+Factors of 8:
+
+1, 2, 4, 8
+
+Factors of 15:
+
+1, 3, 5, 15
+
+Their only common factor is 1.
+
+Therefore:
+
+HCF = 1
+
+🟢 8 and 15 are co-prime numbers.
+
+### Shortcut
+
+For two co-prime positive integers:
+
+**LCM = Product of the numbers**
+
+Example:
+
+LCM of 8 and 15:
+
+= 8 × 15
+
+= **120**
+
+## 🔵 7. When One Number Divides Another
+
+If the smaller number divides the larger number exactly:
+
+- HCF = Smaller number.
+- LCM = Larger number.
+
+### Example: Find HCF and LCM of 6 and 24.
+
+24 ÷ 6 = 4
+
+Therefore, 6 divides 24 exactly.
+
+🟢 HCF = 6
+
+🟢 LCM = 24
+
+## 🟠 8. HCF and LCM of Fractions
+
+For positive fractions expressed in their lowest terms:
+
+### HCF formula
+
+HCF of fractions = HCF of numerators ÷ LCM of denominators
+
+### LCM formula
+
+LCM of fractions = LCM of numerators ÷ HCF of denominators
+
+### Example: Find HCF and LCM of 2/3 and 4/9.
+
+**HCF:**
+
+- HCF of numerators 2 and 4 = 2.
+- LCM of denominators 3 and 9 = 9.
+
+HCF = 2/9
+
+**LCM:**
+
+- LCM of numerators 2 and 4 = 4.
+- HCF of denominators 3 and 9 = 3.
+
+LCM = 4/3
+
+🟢 Answers:
+
+- HCF = 2/9
+- LCM = 4/3
+
+## 🟣 9. Word Problems – How to Identify HCF or LCM
+
+This is very important for placement examinations.
+
+### When to use HCF?
+
+Look for situations such as:
+
+- Greatest possible size.
+- Largest equal groups.
+- Maximum length of pieces.
+- Dividing items equally without leftovers.
+
+**Example:**
+
+Three ropes have lengths 12 m, 18 m and 24 m. They must be cut into equal pieces of the greatest possible length.
+
+Find the HCF:
+
+12 = 2 × 2 × 3
+
+18 = 2 × 3 × 3
+
+24 = 2 × 2 × 2 × 3
+
+Common prime factors:
+
+2 × 3 = 6
+
+🟢 Greatest possible length = 6 m.
+
+### When to use LCM?
+
+Look for situations such as:
+
+- Events happening together again.
+- Bells ringing at intervals.
+- People completing repeated cycles.
+- Smallest common time or quantity.
+
+**Example:**
+
+Two bells ring every 12 minutes and 18 minutes. If they ring together now, when will they ring together again?
+
+12 = 2 × 2 × 3
+
+18 = 2 × 3 × 3
+
+Take the greatest number of appearances of each prime:
+
+LCM = 2 × 2 × 3 × 3
+
+= 36
+
+🟢 They will ring together after 36 minutes.
+
+💡 Memory trick:
+
+- HCF → Divide, cut, group.
+- LCM → Repeat, meet, together again.
+
+## 🔴 10. My Practice Test – 15 Questions
+
+🏆 **My result: 13/15**
+
+| Questions | My performance |
+|---|---|
+| Q1–Q11 | Correct |
+| Q12 | Incorrect |
+| Q13–Q14 | Correct |
+| Q15 | Incorrect |
+
+### ❌ Mistake 1 – Question 12
+
+Two bells ring every 12 minutes and 18 minutes. When will they ring together again?
+
+My answer: 24 minutes.
+
+Correct solution:
+
+12 = 2 × 2 × 3
+
+18 = 2 × 3 × 3
+
+LCM = 2 × 2 × 3 × 3
+
+= 4 × 9
+
+= **36 minutes**
+
+🟢 Correct answer: 36 minutes.
+
+### ❌ Mistake 2 – Question 15
+
+If 8 × 96 = 24 × x, find x.
+
+My answer: 36.
+
+Correct solution:
+
+8 × 96 = 24 × x
+
+x = (8 × 96) ÷ 24
+
+x = 768 ÷ 24
+
+🟢 **x = 32**
+
+## 📌 11. Quick Revision Sheet
+
+| Concept | Formula / Rule |
+|---|---|
+| HCF | Common prime factors with lowest counts |
+| LCM | All prime factors with highest counts |
+| HCF × LCM | Product of two numbers |
+| Co-prime numbers | HCF = 1 |
+| LCM of co-prime numbers | Product of numbers |
+| One number divides another | HCF = smaller; LCM = larger |
+| HCF of fractions | HCF numerators ÷ LCM denominators |
+| LCM of fractions | LCM numerators ÷ HCF denominators |
+
+### ⭐ Most Important Formulas
+
+**HCF × LCM = First number × Second number**
+
+**LCM = (First number × Second number) ÷ HCF**
+
+## 🎯 12. Final Learning Checklist
+
+- [x] Understand HCF.
+- [x] Understand LCM.
+- [x] Learn prime factorisation method.
+- [x] Learn HCF × LCM formula.
+- [x] Understand co-prime numbers.
+- [x] Learn fraction HCF and LCM.
+- [x] Solve word problems.
+- [x] Complete 15 practice questions.
+
+🌟 **My score: 13/15**
+
+Every mistake is an opportunity to improve. Revise the two mistakes and keep moving forward! 🚀
