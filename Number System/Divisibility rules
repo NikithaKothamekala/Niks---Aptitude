@@ -1,0 +1,555 @@
+Let's prepare **Topic 2** for your GitHub notebook, coder! 🚀
+
+# **Topic 2 – Divisibility Rules**
+
+This note covers the divisibility rules, shortcut methods, combined divisibility tests, solved examples and placement practice with explanations.
+
+# Topic 2: Number System – Divisibility Rules
+
+## 1. Introduction
+
+Divisibility means checking whether one number can be divided by another number without leaving any remainder.
+
+For example:
+
+12 ÷ 3 = 4
+
+Since the remainder is zero, 12 is divisible by 3.
+
+But:
+
+14 ÷ 3 = 4 remainder 2
+
+Therefore, 14 is not divisible by 3.
+
+**Important:** A number is divisible by another number if the remainder is zero.
+
+---
+
+## 2. Divisibility Rules
+
+### Rule 1: Divisibility by 2
+
+A number is divisible by 2 if its last digit is:
+
+0, 2, 4, 6 or 8.
+
+Examples:
+
+- 248 → Divisible by 2 (last digit is 8).
+- 350 → Divisible by 2 (last digit is 0).
+- 135 → Not divisible by 2 (last digit is 5).
+
+Shortcut: Check only the last digit.
+
+### Rule 2: Divisibility by 3
+
+A number is divisible by 3 if the sum of its digits is divisible by 3.
+
+Example: Is 729 divisible by 3?
+
+Add the digits:
+
+7 + 2 + 9 = 18
+
+18 is divisible by 3.
+
+Therefore, 729 is divisible by 3.
+
+Another example:
+
+145 → 1 + 4 + 5 = 10
+
+10 is not divisible by 3.
+
+Therefore, 145 is not divisible by 3.
+
+Shortcut: Add all digits and check the sum.
+
+### Rule 3: Divisibility by 4
+
+A number is divisible by 4 if its last two digits form a number divisible by 4.
+
+Example: Is 1236 divisible by 4?
+
+Last two digits = 36.
+
+36 ÷ 4 = 9.
+
+Therefore, 1236 is divisible by 4.
+
+Example: Is 1234 divisible by 4?
+
+Last two digits = 34.
+
+34 is not divisible by 4.
+
+Therefore, 1234 is not divisible by 4.
+
+Shortcut: Check only the last two digits.
+
+### Rule 4: Divisibility by 5
+
+A number is divisible by 5 if its last digit is either 0 or 5.
+
+Examples:
+
+- 340 → Divisible by 5.
+- 135 → Divisible by 5.
+- 342 → Not divisible by 5.
+
+Shortcut: Last digit must be 0 or 5.
+
+### Rule 5: Divisibility by 6
+
+A number is divisible by 6 if it is divisible by both 2 and 3.
+
+Example: Is 144 divisible by 6?
+
+Step 1: Check divisibility by 2.
+
+Last digit = 4. So it is divisible by 2.
+
+Step 2: Check divisibility by 3.
+
+1 + 4 + 4 = 9.
+
+9 is divisible by 3.
+
+Therefore, 144 is divisible by 6.
+
+Example: Is 125 divisible by 6?
+
+125 is not divisible by 2.
+
+Therefore, it is not divisible by 6.
+
+Shortcut: Check both 2 and 3.
+
+### Rule 6: Divisibility by 8
+
+A number is divisible by 8 if its last three digits form a number divisible by 8.
+
+Example: Is 4536 divisible by 8?
+
+Last three digits = 536.
+
+536 ÷ 8 = 67.
+
+Therefore, 4536 is divisible by 8.
+
+Example: Is 1234 divisible by 8?
+
+Last three digits = 234.
+
+234 is not divisible by 8.
+
+Therefore, 1234 is not divisible by 8.
+
+Shortcut: Check only the last three digits.
+
+### Rule 7: Divisibility by 9
+
+A number is divisible by 9 if the sum of its digits is divisible by 9.
+
+Example: Is 729 divisible by 9?
+
+7 + 2 + 9 = 18.
+
+18 is divisible by 9.
+
+Therefore, 729 is divisible by 9.
+
+Example: Is 235 divisible by 9?
+
+2 + 3 + 5 = 10.
+
+10 is not divisible by 9.
+
+Therefore, 235 is not divisible by 9.
+
+Shortcut: Add all digits and check divisibility by 9.
+
+### Rule 8: Divisibility by 10
+
+A number is divisible by 10 if its last digit is zero.
+
+Examples:
+
+- 120 → Divisible by 10.
+- 450 → Divisible by 10.
+- 125 → Not divisible by 10.
+
+Shortcut: Last digit must be 0.
+
+### Rule 9: Divisibility by 11
+
+A number is divisible by 11 if the difference between the sums of alternate-position digits is zero or a multiple of 11.
+
+Example: Is 2728 divisible by 11?
+
+Write the digits in alternate groups:
+
+First group: 2 + 2 = 4
+
+Second group: 7 + 8 = 15
+
+Find the difference:
+
+15 − 4 = 11
+
+11 is divisible by 11.
+
+Therefore, 2728 is divisible by 11.
+
+Example: Is 1234 divisible by 11?
+
+First group: 1 + 3 = 4
+
+Second group: 2 + 4 = 6
+
+Difference = 6 − 4 = 2.
+
+2 is not divisible by 11.
+
+Therefore, 1234 is not divisible by 11.
+
+Shortcut: Alternate digit sums; their difference must be 0 or a multiple of 11.
+
+### Rule 10: Divisibility by 7
+
+A useful shortcut:
+
+1. Take the last digit.
+2. Double it.
+3. Subtract the doubled value from the remaining number.
+4. Repeat if necessary.
+
+Example: Is 203 divisible by 7?
+
+Remaining number = 20.
+
+Last digit = 3.
+
+Double 3 = 6.
+
+Subtract:
+
+20 − 6 = 14.
+
+14 is divisible by 7.
+
+Therefore, 203 is divisible by 7.
+
+---
+
+## 3. Combined Divisibility Rules
+
+Some numbers can be tested using two simpler divisibility rules.
+
+| Divisible by | Check                |
+| ------------ | -------------------- |
+| 6            | Divisible by 2 and 3 |
+| 12           | Divisible by 3 and 4 |
+| 15           | Divisible by 3 and 5 |
+| 18           | Divisible by 2 and 9 |
+| 24           | Divisible by 3 and 8 |
+| 36           | Divisible by 4 and 9 |
+
+### Example 1: Is 216 divisible by 24?
+
+Check divisibility by 3:
+
+2 + 1 + 6 = 9.
+
+9 is divisible by 3.
+
+Check divisibility by 8:
+
+216 ÷ 8 = 27.
+
+Both conditions are satisfied.
+
+Therefore, 216 is divisible by 24.
+
+### Example 2: Is 144 divisible by 36?
+
+Check divisibility by 4:
+
+Last two digits = 44.
+
+44 ÷ 4 = 11.
+
+Check divisibility by 9:
+
+1 + 4 + 4 = 9.
+
+9 is divisible by 9.
+
+Therefore, 144 is divisible by 36.
+
+---
+
+## 4. Finding Missing Digits
+
+These questions are common in placement aptitude.
+
+### Example 1: Find x if 72x is divisible by 9.
+
+Rule: Sum of digits must be divisible by 9.
+
+7 + 2 + x = 9 + x.
+
+Possible digit values:
+
+- x = 0 → Sum = 9.
+- x = 9 → Sum = 18.
+
+Both are divisible by 9.
+
+**Answer: x = 0 or 9.**
+
+Important: A question asking for one missing digit may have more than one valid answer. Always check all possibilities.
+
+### Example 2: Find the smallest digit x that makes 34x divisible by 3.
+
+3 + 4 + x = 7 + x.
+
+The smallest digit that makes this sum divisible by 3 is 2.
+
+7 + 2 = 9.
+
+Therefore, x = 2.
+
+### Example 3: Find x if 4x2 is divisible by 4.
+
+Check the last two digits: x2.
+
+Possible values are:
+
+12, 32, 52, 72 and 92.
+
+All are divisible by 4.
+
+Therefore:
+
+x = 1, 3, 5, 7 or 9.
+
+---
+
+## 5. Important Shortcuts and Memory Tricks
+
+| Number | Divisibility shortcut                                       |
+| ------ | ----------------------------------------------------------- |
+| 2      | Last digit is even                                          |
+| 3      | Sum of digits divisible by 3                                |
+| 4      | Last two digits divisible by 4                              |
+| 5      | Last digit is 0 or 5                                        |
+| 6      | Divisible by both 2 and 3                                   |
+| 7      | Double last digit and subtract                              |
+| 8      | Last three digits divisible by 8                            |
+| 9      | Sum of digits divisible by 9                                |
+| 10     | Last digit is 0                                             |
+| 11     | Difference of alternate digit sums is 0 or a multiple of 11 |
+
+### Memory Tricks
+
+- 2 → Last digit.
+- 3 → Add digits.
+- 4 → Last 2 digits.
+- 5 → 0 or 5.
+- 6 → Check 2 and 3.
+- 8 → Last 3 digits.
+- 9 → Add digits.
+- 10 → Ends in zero.
+- 11 → Alternate addition and subtraction.
+
+---
+
+## 6. Placement Practice – Solved Questions
+
+### Question 1
+
+Is 248 divisible by 2?
+
+Solution:
+
+Last digit = 8.
+
+Since 8 is even, 248 is divisible by 2.
+
+Answer: Yes.
+
+### Question 2
+
+Is 350 divisible by 5?
+
+Solution:
+
+Last digit = 0.
+
+A number ending in 0 is divisible by 5.
+
+Answer: Yes.
+
+### Question 3
+
+Is 333 divisible by 3?
+
+Solution:
+
+3 + 3 + 3 = 9.
+
+9 is divisible by 3.
+
+Answer: Yes.
+
+### Question 4
+
+Is 1234 divisible by 4?
+
+Solution:
+
+Last two digits = 34.
+
+34 is not divisible by 4.
+
+Answer: No.
+
+### Question 5
+
+Is 4536 divisible by 8?
+
+Solution:
+
+Last three digits = 536.
+
+536 ÷ 8 = 67.
+
+Answer: Yes.
+
+### Question 6
+
+Find x if 72x is divisible by 9.
+
+Solution:
+
+7 + 2 + x = 9 + x.
+
+For divisibility by 9, the sum must be a multiple of 9.
+
+Possible values are 9 and 18.
+
+Therefore, x = 0 or 9.
+
+Answer: 0 or 9.
+
+### Question 7
+
+Find x if 4x2 is divisible by 4.
+
+Solution:
+
+The last two digits must be divisible by 4.
+
+Possible endings are 12, 32, 52, 72 and 92.
+
+Therefore, x = 1, 3, 5, 7 or 9.
+
+Answer: 1, 3, 5, 7 or 9.
+
+### Question 8
+
+Which number is divisible by 11: 2728 or 1234?
+
+Solution for 2728:
+
+(2 + 2) − (7 + 8) = 4 − 15 = −11.
+
+Since −11 is a multiple of 11, 2728 is divisible by 11.
+
+Solution for 1234:
+
+(1 + 3) − (2 + 4) = 4 − 6 = −2.
+
+Since −2 is not a multiple of 11, 1234 is not divisible by 11.
+
+Answer: 2728.
+
+### Question 9
+
+Which number is divisible by 24: 120 or 125?
+
+Solution for 120:
+
+120 is divisible by 3 because 1 + 2 + 0 = 3.
+
+120 is divisible by 8 because 120 ÷ 8 = 15.
+
+Therefore, 120 is divisible by 24.
+
+125 is not divisible by 3.
+
+Answer: 120.
+
+### Question 10
+
+Which number is divisible by 36: 144 or 145?
+
+Solution for 144:
+
+Last two digits = 44, which is divisible by 4.
+
+Digit sum = 1 + 4 + 4 = 9, which is divisible by 9.
+
+Therefore, 144 is divisible by 36.
+
+145 is not divisible by 4.
+
+Answer: 144.
+
+---
+
+## 7. Common Mistakes to Avoid
+
+1. For divisibility by 4, check the last two digits, not the digit sum.
+2. For divisibility by 8, check the last three digits.
+3. For divisibility by 6, both 2 and 3 rules must be satisfied.
+4. For divisibility by 11, calculate the difference between alternate digit sums.
+5. When finding a missing digit, check every possible digit from 0 to 9.
+6. Do not assume that a missing-digit question has only one solution.
+7. For combined divisibility rules, satisfy every required condition.
+
+---
+
+## 8. Quick Revision Sheet
+
+- Divisibility means remainder = 0.
+- 2: Last digit even.
+- 3: Sum of digits divisible by 3.
+- 4: Last two digits divisible by 4.
+- 5: Last digit 0 or 5.
+- 6: Divisible by 2 and 3.
+- 7: Double the last digit and subtract from the remaining number.
+- 8: Last three digits divisible by 8.
+- 9: Sum of digits divisible by 9.
+- 10: Last digit 0.
+- 11: Difference of alternate digit sums is 0 or a multiple of 11.
+
+## 9. Final Summary
+
+Divisibility rules help us check whether a number is divisible by another number without performing full division.
+
+They are useful for:
+
+- Finding missing digits.
+- Checking factors.
+- Solving HCF and LCM problems.
+- Solving number-system aptitude questions.
+- Saving time in placement examinations.
+
+**Topic 2 completed – Number System: Divisibility Rules.**
+
+Topic 2 notes ready
+
+Topic 2 is ready for your GitHub notebook! When you're ready, say **"next"** for Topic 3: Factors and Multiples. 💪
