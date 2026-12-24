@@ -1,190 +1,151 @@
-Let's go, coder! 🚀 Here are your **Topic 3 GitHub notes – Factors and Multiples**, with colourful headings, formulas, examples, shortcuts, and your test performance.
-
 # 🌈 Topic 3: Number System – Factors and Multiples
 
-> 📚 **Aptitude Preparation | Placement Level**
->
-> 🎯 **Topic status:** Completed\
-> 🏆 **My test score:** 29/30
+📚 **Placement Aptitude Preparation**
 
----
+🏆 **My test score: 29/30**
 
 ## 🔵 1. What are Factors?
 
-A **factor** is a number that divides another number exactly, leaving a remainder of zero.
+A factor is a number that divides another number exactly, leaving a remainder of zero.
 
-### Example
+**Example: Find the factors of 12.**
 
-Find the factors of 12.
-
-12 can be divided exactly by:
-
-- 12 ÷ 1 = 12
-- 12 ÷ 2 = 6
-- 12 ÷ 3 = 4
-- 12 ÷ 4 = 3
-- 12 ÷ 6 = 2
-- 12 ÷ 12 = 1
+12 ÷ 1 = 12  
+12 ÷ 2 = 6  
+12 ÷ 3 = 4  
+12 ÷ 4 = 3  
+12 ÷ 6 = 2  
+12 ÷ 12 = 1
 
 🟢 **Factors of 12 = 1, 2, 3, 4, 6, 12**
 
-💡 Memory trick: Factors divide; multiples multiply.
-
----
-
 ## 🟢 2. What are Multiples?
 
-A **multiple** is the result obtained by multiplying a number by positive integers.
+A multiple is obtained by multiplying a number by positive integers.
 
-### Example
+**Example: Find the multiples of 5.**
 
-Multiples of 5:
-
-- 5 × 1 = 5
-- 5 × 2 = 10
-- 5 × 3 = 15
-- 5 × 4 = 20
-- 5 × 5 = 25
+5 × 1 = 5  
+5 × 2 = 10  
+5 × 3 = 15  
+5 × 4 = 20  
+5 × 5 = 25
 
 🟢 **Multiples of 5 = 5, 10, 15, 20, 25, ...**
 
-### Difference between Factors and Multiples
+### Difference Between Factors and Multiples
 
-| Factors                          | Multiples                        |
-| -------------------------------- | -------------------------------- |
-| Divide a number exactly          | Obtained by multiplication       |
-| Limited in number                | Infinite in number               |
+| Factors | Multiples |
+|---|---|
+| Divide a number exactly | Obtained by multiplication |
+| Limited in number | Infinite in number |
 | Factors of 12: 1, 2, 3, 4, 6, 12 | Multiples of 12: 12, 24, 36, ... |
 
----
+💡 Memory trick: Factors divide; multiples multiply.
 
 ## 🟣 3. Prime Factorisation
 
 Prime factorisation means expressing a number as a product of prime numbers.
 
-### Example: Prime factorisation of 60
+**Example 1: Find the prime factorisation of 60.**
 
-Step 1: Divide by the smallest prime number.
-
-60 ÷ 2 = 30
-
-Step 2:
-
-30 ÷ 2 = 15
-
-Step 3:
-
-15 ÷ 3 = 5
-
-Step 4:
-
-5 ÷ 5 = 1
+Step 1: 60 ÷ 2 = 30  
+Step 2: 30 ÷ 2 = 15  
+Step 3: 15 ÷ 3 = 5  
+Step 4: 5 ÷ 5 = 1
 
 Therefore:
 
 **60 = 2 × 2 × 3 × 5**
 
-Using powers:
+**Example 2: Find the prime factorisation of 40.**
 
-🟢 **60 = 2² × 3 × 5**
+40 ÷ 2 = 20  
+20 ÷ 2 = 10  
+10 ÷ 2 = 5  
+5 ÷ 5 = 1
 
-### Another example: Prime factorisation of 40
+Therefore:
 
-40 = 2 × 2 × 2 × 5
+**40 = 2 × 2 × 2 × 5**
 
-🟢 **40 = 2³ × 5**
-
-💡 Shortcut: Always start dividing by the smallest prime number: 2, 3, 5, 7, 11...
-
----
+💡 Shortcut: Always try the smallest prime numbers first: 2, 3, 5, 7, 11...
 
 ## 🟠 4. Formula to Find the Number of Factors
 
-This is one of the most important placement aptitude concepts.
+This is an important placement aptitude formula.
 
-If a number is expressed as:
+If a number is written as:
 
-[\
-N=a^p\times b^q\times c^r\
-]
+N = a × a × b × b × b
 
-Then:
+Count how many times each prime number appears.
 
-[\
-\boxed{\text{Number of factors}=(p+1)(q+1)(r+1)}\
-]
+- Number of 2s = 2
+- Number of 3s = 3
 
-### What do the letters mean?
+Formula:
 
-- (p) = Power of the first prime factor.
-- (q) = Power of the second prime factor.
-- (r) = Power of the third prime factor.
+**Number of factors = (2 + 1) × (3 + 1)**
 
 ### Example 1: Find the number of factors of 60.
 
-Prime factorisation:
+First, prime factorisation:
 
-[\
-60=2^2\times3^1\times5^1\
-]
+60 = 2 × 2 × 3 × 5
+
+Count the prime factors:
+
+- 2 appears 2 times.
+- 3 appears 1 time.
+- 5 appears 1 time.
 
 Apply the formula:
 
-[\
-\=(2+1)(1+1)(1+1)\
-]
+= (2 + 1) × (1 + 1) × (1 + 1)
 
-[\
-\=3\times2\times2\
-]
+= 3 × 2 × 2
 
-[\
-\boxed{12}\
-]
+= **12**
 
-🟢 **Answer: 60 has 12 positive factors.**
+🟢 Answer: 60 has 12 positive factors.
 
 ### Example 2: Find the number of factors of 72.
 
 Prime factorisation:
 
-[\
-72=2^3\times3^2\
-]
+72 = 2 × 2 × 2 × 3 × 3
+
+Count:
+
+- 2 appears 3 times.
+- 3 appears 2 times.
 
 Apply the formula:
 
-[\
-\=(3+1)(2+1)\
-]
+= (3 + 1) × (2 + 1)
 
-[\
-\=4\times3\
-]
+= 4 × 3
 
-[\
-\boxed{12}\
-]
+= **12**
 
-🟢 **Answer: 12 factors.**
-
----
+🟢 Answer: 72 has 12 positive factors.
 
 ## 🔴 5. Important Properties
 
-| Property                                       | Explanation                            |
-| ---------------------------------------------- | -------------------------------------- |
-| Factor of every positive integer               | 1                                      |
-| Every positive integer is a factor of itself   | Example: 8 is a factor of 8            |
-| Every positive integer is a multiple of itself | Example: 8 is a multiple of 8          |
-| Prime number                                   | Exactly 2 positive factors             |
-| Composite number                               | More than 2 positive factors           |
-| Number 1                                       | Exactly 1 positive factor              |
-| Number 0                                       | Has no finite list of positive factors |
+| Property | Explanation |
+|---|---|
+| Factor of every positive integer | 1 |
+| Every positive integer is a factor of itself | 8 is a factor of 8 |
+| Every positive integer is a multiple of itself | 8 is a multiple of 8 |
+| Prime number | Exactly 2 positive factors |
+| Composite number | More than 2 positive factors |
+| Number 1 | Exactly 1 positive factor |
+| Number 0 | Has infinitely many integer divisors, but is not treated as an ordinary positive integer in factor-count questions |
 
 ### ⭐ Special Property: Perfect Squares
 
-A positive perfect square always has an **odd number of positive factors**.
+A positive perfect square always has an odd number of positive factors.
 
 Examples:
 
@@ -198,61 +159,55 @@ Examples:
 - Perfect square → Odd number of factors.
 - Non-perfect square → Even number of factors.
 
----
-
 ## 🟣 6. Placement Shortcuts
 
-**Shortcut 1: Finding the number of factors**
+**Shortcut 1: Find the number of factors quickly.**
 
-Never list every factor when the prime factorisation formula can solve the problem directly.
+Example: Find the number of factors of 100.
 
-Example:
+Prime factorisation:
 
-[\
-100=2^2\times5^2\
-]
+100 = 2 × 2 × 5 × 5
 
 Number of factors:
 
-[\
-(2+1)(2+1)=9\
-]
+= (2 + 1) × (2 + 1)
 
-**Shortcut 2: Check whether a number is a perfect square**
+= 3 × 3
 
-If its prime factorisation contains only even powers, it is a perfect square.
+= **9**
+
+**Shortcut 2: Check whether a number is a perfect square.**
+
+If every prime factor appears an even number of times, the number is a perfect square.
 
 Example:
 
-[\
-144=2^4\times3^2\
-]
+144 = 2 × 2 × 2 × 2 × 3 × 3
 
-Both powers are even, so 144 is a perfect square.
+Every prime factor appears an even number of times.
 
-**Shortcut 3: Prime numbers**
+Therefore, 144 is a perfect square.
+
+**Shortcut 3: Identify a prime number.**
 
 A prime number has exactly two positive factors: 1 and itself.
 
-Example: 13 → 1 and 13.
-
----
+Example: 13 → Factors are 1 and 13.
 
 ## 📝 7. My Practice Test – 30 Questions
 
 🏆 **My result: 29/30**
 
-I answered 29 questions correctly and made one mistake.
+| Questions | My performance |
+|---|---|
+| Q1–Q10 | Correct |
+| Q11 | Incorrect |
+| Q12–Q30 | Correct |
 
-| Question | My answer | Result |
-| -------- | --------- | ------ |
-| Q1–Q10   | Correct   | 🟢     |
-| Q11      | 6         | 🔴     |
-| Q12–Q30  | Correct   | 🟢     |
+### ❌ My Mistake – Question 11
 
-### ❌ Question I Got Wrong
-
-**Q11. Find the number of positive factors of 36.**
+**Find the number of positive factors of 36.**
 
 My answer: 6
 
@@ -260,69 +215,43 @@ Correct solution:
 
 Prime factorisation:
 
-[\
-36=2^2\times3^2\
-]
+36 = 2 × 2 × 3 × 3
 
-Apply the formula:
+Number of factors:
 
-[\
-(2+1)(2+1)\
-]
+= (2 + 1) × (2 + 1)
 
-[\
-\=3\times3\
-]
+= 3 × 3
 
-[\
-\boxed{9}\
-]
+= **9**
 
-🟢 Correct answer: **9**
-
-💡 Remember: Add 1 to every prime power, then multiply the results.
-
----
+🟢 Correct answer: 9.
 
 ## 📌 8. Quick Revision Sheet
 
-| Concept             | Remember                             |
-| ------------------- | ------------------------------------ |
-| Factor              | Divides exactly                      |
-| Multiple            | Obtained by multiplication           |
-| Prime factorisation | Expressing a number as prime factors |
-| Number of factors   | Multiply (power + 1)                 |
-| Prime number        | Exactly 2 factors                    |
-| Composite number    | More than 2 factors                  |
-| Number 1            | Only 1 factor                        |
-| Perfect square      | Odd number of factors                |
+| Concept | Remember |
+|---|---|
+| Factor | Divides exactly |
+| Multiple | Obtained by multiplication |
+| Prime factorisation | Express a number as prime factors |
+| Number of factors | Multiply (count of each prime + 1) |
+| Prime number | Exactly 2 factors |
+| Composite number | More than 2 factors |
+| Number 1 | Only 1 positive factor |
+| Perfect square | Odd number of positive factors |
 
-### ⭐ Most Important Formula
+### ⭐ Important Formula
 
-[\
-\boxed{N=a^p b^q c^r}\
-]
-
-[\
-\boxed{D(N)=(p+1)(q+1)(r+1)}\
-]
-
-Where (D(N)) represents the number of positive factors.
-
----
+**Number of factors = (First prime count + 1) × (Second prime count + 1) × ...**
 
 ## 🎯 9. Final Learning Checklist
 
-- Understand factors.
-- Understand multiples.
-- Learn prime factorisation.
-- Calculate the number of factors.
-- Understand important properties.
-- Practise placement-level questions.
-- Complete the practice test.
+- [x] Understand factors.
+- [x] Understand multiples.
+- [x] Learn prime factorisation.
+- [x] Calculate the number of factors.
+- [x] Understand important properties.
+- [x] Practise placement-level questions.
+- [x] Complete the practice test.
 
-**My performance: 29/30 – Excellent work! 🏆**
-
-> 🌟 One mistake is not a failure. It tells me exactly what I need to revise. Keep practising and keep improving!
-
-🎉 **Topic 3 notes completed!** Type **next** when you're ready for Topic 4: HCF and LCM GitHub notes.
+🌟 **My score: 29/30 – Excellent work!**
