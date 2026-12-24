@@ -1,0 +1,285 @@
+Of course, coder! ❤️ That's enough aptitude for today. You've worked hard, so take a good break.
+
+We'll prepare your GitHub notes **one topic at a time**, starting with Topic 1. Each note will include:
+
+- Complete concepts from beginner to placement level.
+- Definitions and important formulas.
+- Simple examples with step-by-step solutions.
+- How to identify and solve questions.
+- Shortcuts and memory tricks.
+- Practice questions with answers and explanations.
+- Common mistakes and revision points.
+
+# **Topic 1 – Number System: Types of Numbers**
+
+# Topic 1: Number System – Types of Numbers
+
+## 1. Introduction
+
+A Number System is a way of classifying and representing numbers.
+
+In aptitude, understanding the different types of numbers is important because many placement questions are based on these concepts.
+
+## 2. Types of Numbers
+
+### A. Natural Numbers (N)
+
+Natural numbers are counting numbers.
+
+Examples:\
+1, 2, 3, 4, 5, 6, ...
+
+Important:
+
+- Natural numbers start from 1.
+- Zero is not included in our convention.
+
+### B. Whole Numbers (W)
+
+Whole numbers include zero and all natural numbers.
+
+Examples:\
+0, 1, 2, 3, 4, 5, ...
+
+Important:
+
+- Whole numbers start from 0.
+- Negative numbers are not included.
+
+### C. Integers (Z)
+
+Integers include positive numbers, negative numbers and zero.
+
+Examples:\
+..., -3, -2, -1, 0, 1, 2, 3, ...
+
+Important:
+
+- Integers can be positive, negative or zero.
+- Fractions and decimals such as 1/2 and 2.5 are not integers.
+
+### D. Rational Numbers (Q)
+
+A rational number is a number that can be written in the form:
+
+**p/q**, where p and q are integers and q ≠ 0.
+
+Examples:
+
+- 1/2
+- 3/4
+- -5/2
+- 5 = 5/1
+- 0 = 0/1
+- 0.5 = 1/2
+
+Important:
+
+- Terminating decimals are rational.
+- Repeating decimals are rational.
+- Every integer is also a rational number.
+
+### E. Irrational Numbers
+
+Irrational numbers cannot be expressed as a fraction of two integers.
+
+Examples:
+
+- √2
+- √3
+- √5
+- π
+
+Important:
+
+- Their decimal expansions are non-terminating and non-repeating.
+- They cannot be written as p/q, where p and q are integers and q ≠ 0.
+
+### F. Real Numbers (R)
+
+Real numbers include both rational and irrational numbers.
+
+Examples:
+
+- 5
+- -3
+- 1/2
+- √2
+- π
+
+Therefore:
+
+**Real Numbers = Rational Numbers + Irrational Numbers**
+
+## 3. Relationship Between Number Types
+
+The number types follow this relationship:
+
+N ⊂ W ⊂ Z ⊂ Q ⊂ R
+
+Meaning:
+
+- Every natural number is a whole number.
+- Every whole number is an integer.
+- Every integer is a rational number.
+- Every rational number is a real number.
+- Irrational numbers are also real numbers, but they are not rational.
+
+## 4. Even and Odd Numbers
+
+### Even Numbers
+
+Numbers divisible by 2 without a remainder are called even numbers.
+
+Examples:\
+2, 4, 6, 8, 10, 12, 14...
+
+Shortcut:\
+A number ending in 0, 2, 4, 6 or 8 is even.
+
+### Odd Numbers
+
+Numbers that are not divisible by 2 exactly are called odd numbers.
+
+Examples:\
+1, 3, 5, 7, 9, 11, 13...
+
+Shortcut:\
+A number ending in 1, 3, 5, 7 or 9 is odd.
+
+## 5. Prime and Composite Numbers
+
+### Prime Numbers
+
+A prime number has exactly two positive factors:\
+1 and itself.
+
+Examples:\
+2, 3, 5, 7, 11, 13, 17, 19...
+
+Important:
+
+- 2 is the only even prime number.
+- 1 is not a prime number.
+- A prime number has exactly two positive factors.
+
+### Composite Numbers
+
+A composite number has more than two positive factors.
+
+Examples:\
+4, 6, 8, 9, 10, 12, 14, 15...
+
+Important:
+
+- 4 has factors 1, 2 and 4.
+- 6 has factors 1, 2, 3 and 6.
+- 0 and 1 are neither prime nor composite.
+
+## 6. Important Comparison Table
+
+| Number | Classification                                              |
+| ------ | ----------------------------------------------------------- |
+| 0      | Whole, integer, rational, real                              |
+| 1      | Natural, whole, integer, rational, real                     |
+| -5     | Integer, rational, real                                     |
+| 1/2    | Rational, real                                              |
+| √2     | Irrational, real                                            |
+| 7      | Natural, whole, integer, rational, real; odd and prime      |
+| 8      | Natural, whole, integer, rational, real; even and composite |
+| 11     | Natural, whole, integer, rational, real; odd and prime      |
+
+## 7. Worked Examples
+
+### Example 1: Is 0 a natural number?
+
+Answer: No.
+
+Explanation: Natural numbers start from 1 in our convention. Zero belongs to whole numbers.
+
+### Example 2: Is 5 a rational number?
+
+Answer: Yes.
+
+Explanation:
+
+5 can be written as 5/1.
+
+Since it can be expressed as p/q, it is rational.
+
+### Example 3: Is √2 rational or irrational?
+
+Answer: Irrational.
+
+Explanation: √2 cannot be expressed as a fraction of two integers. Its decimal expansion is non-terminating and non-repeating.
+
+### Example 4: Is 9 prime or composite?
+
+Answer: Composite.
+
+Explanation:
+
+Factors of 9 are 1, 3 and 9.
+
+Since it has three positive factors, it is composite.
+
+### Example 5: Is 2 prime or composite?
+
+Answer: Prime.
+
+Explanation:
+
+Factors of 2 are 1 and 2.
+
+It has exactly two positive factors, so it is prime.
+
+## 8. Memory Tricks
+
+1. Natural = Counting numbers starting from 1.
+2. Whole = Natural numbers + 0.
+3. Integers = Positive numbers + Negative numbers + 0.
+4. Rational = Can be written as p/q.
+5. Irrational = Cannot be written as p/q.
+6. Real = Rational + Irrational.
+7. Prime = Exactly two positive factors.
+8. Composite = More than two positive factors.
+9. Even = Last digit 0, 2, 4, 6 or 8.
+10. Odd = Last digit 1, 3, 5, 7 or 9.
+
+## 9. Common Mistakes to Avoid
+
+- Do not consider 0 a natural number under our convention.
+- Do not consider 1 a prime number.
+- Do not consider 2 a composite number.
+- Remember that every integer is rational.
+- Remember that every irrational number is real.
+- Do not confuse terminating decimals with irrational numbers. Terminating decimals are rational.
+
+## 10. Quick Revision Sheet
+
+| Concept            | Remember                     |
+| ------------------ | ---------------------------- |
+| Natural numbers    | 1, 2, 3, ...                 |
+| Whole numbers      | 0, 1, 2, ...                 |
+| Integers           | ..., -2, -1, 0, 1, 2, ...    |
+| Rational numbers   | p/q, q ≠ 0                   |
+| Irrational numbers | Cannot be expressed as p/q   |
+| Real numbers       | Rational + Irrational        |
+| Even numbers       | Divisible by 2               |
+| Odd numbers        | Not divisible by 2           |
+| Prime numbers      | Exactly 2 positive factors   |
+| Composite numbers  | More than 2 positive factors |
+
+## 11. Final Summary
+
+Number System classification is the foundation of aptitude.
+
+Before solving advanced placement questions, make sure you can identify whether a number is natural, whole, integer, rational, irrational, real, even, odd, prime or composite.
+
+**Topic 1 completed – Number System: Types of Numbers.**
+
+Topic 1 notes ready
+
+That's your first GitHub note! 🎉
+
+Whenever you're ready, just say **"Topic 2"**, and I'll prepare the next note in the same detailed format. We'll build your Number System GitHub notebook step by step. 💪
