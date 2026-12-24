@@ -1,0 +1,349 @@
+# 🌈 Topic 5: Number System – Remainders
+
+📚 **Aptitude Preparation | Placement Level**
+
+🏆 **My practice result: 11/11 valid questions correct**
+
+## 🔵 1. What is a Remainder?
+
+A remainder is the value left over when one number is divided by another.
+
+### Example
+
+Divide 17 by 5.
+
+17 ÷ 5 = 3, remainder 2.
+
+Because:
+
+5 × 3 = 15
+
+17 − 15 = 2
+
+🟢 **Remainder = 2**
+
+## 🟢 2. Important Division Formula
+
+This is the most important formula in remainder problems.
+
+**Dividend = Divisor × Quotient + Remainder**
+
+### Meaning of each term
+
+- Dividend = Number being divided.
+- Divisor = Number by which we divide.
+- Quotient = Answer obtained after division.
+- Remainder = Value left over.
+
+### Example
+
+Divide 23 by 4.
+
+23 ÷ 4 = 5, remainder 3.
+
+Using the formula:
+
+23 = 4 × 5 + 3
+
+23 = 20 + 3
+
+🟢 The remainder is 3.
+
+### Important Rule
+
+The remainder must always be:
+
+- Greater than or equal to 0.
+- Smaller than the divisor.
+
+In simple words:
+
+**0 ≤ Remainder < Divisor**
+
+Example: When dividing by 5, possible remainders are 0, 1, 2, 3 and 4.
+
+A remainder of 5 is not possible.
+
+---
+
+## 🟣 3. Remainder in Addition
+
+When adding numbers, divide each number by the divisor and add their remainders.
+
+### Example
+
+Find the remainder when 17 + 23 is divided by 5.
+
+Step 1:
+
+17 ÷ 5 → Remainder 2.
+
+Step 2:
+
+23 ÷ 5 → Remainder 3.
+
+Step 3: Add the remainders.
+
+2 + 3 = 5
+
+5 ÷ 5 → Remainder 0.
+
+🟢 **Final answer = 0**
+
+---
+
+## 🟠 4. Remainder in Multiplication
+
+When multiplying numbers, find the remainder of each number first. Then multiply those remainders.
+
+### Example
+
+Find the remainder when 13 × 17 is divided by 5.
+
+Step 1:
+
+13 ÷ 5 → Remainder 3.
+
+Step 2:
+
+17 ÷ 5 → Remainder 2.
+
+Step 3: Multiply the remainders.
+
+3 × 2 = 6
+
+Step 4:
+
+6 ÷ 5 → Remainder 1.
+
+🟢 **Final answer = 1**
+
+💡 Placement shortcut: Reduce the numbers first, then multiply. This saves time with large numbers.
+
+---
+
+## 🔵 5. Remainder in Subtraction
+
+Find the remainder of each number, subtract them, and adjust the answer if necessary.
+
+### Example
+
+Find the remainder when 28 − 13 is divided by 5.
+
+Step 1:
+
+28 ÷ 5 → Remainder 3.
+
+Step 2:
+
+13 ÷ 5 → Remainder 3.
+
+Step 3:
+
+3 − 3 = 0.
+
+🟢 **Final answer = 0**
+
+### What if the subtraction gives a negative number?
+
+Example:
+
+Find the remainder when 13 − 18 is divided by 5.
+
+13 ÷ 5 → Remainder 3.
+
+18 ÷ 5 → Remainder 3.
+
+3 − 3 = 0.
+
+The remainder is 0.
+
+Another example:
+
+Find the remainder when 12 − 18 is divided by 5.
+
+12 ÷ 5 → Remainder 2.
+
+18 ÷ 5 → Remainder 3.
+
+2 − 3 = −1.
+
+Add the divisor 5:
+
+−1 + 5 = 4.
+
+🟢 **Final answer = 4**
+
+---
+
+## 🟣 6. Remainders in Powers
+
+A power means multiplying a number by itself repeatedly.
+
+Example:
+
+2³ = 2 × 2 × 2 = 8.
+
+### Example
+
+Find the remainder when 2³ is divided by 3.
+
+Step 1:
+
+2³ = 2 × 2 × 2 = 8.
+
+Step 2:
+
+8 ÷ 3 = 2, remainder 2.
+
+🟢 **Answer = 2**
+
+### Another example
+
+Find the remainder when 3⁴ is divided by 5.
+
+3⁴ = 3 × 3 × 3 × 3
+
+= 81.
+
+81 ÷ 5 = 16, remainder 1.
+
+🟢 **Answer = 1**
+
+---
+
+## 🟠 7. Important Placement Shortcuts
+
+### Shortcut 1: If a number is completely divisible
+
+If a number is divisible by another number, its remainder is zero.
+
+Example:
+
+45 ÷ 5 = 9.
+
+🟢 Remainder = 0.
+
+### Shortcut 2: Reduce large numbers
+
+Example:
+
+Find the remainder when 123 × 47 is divided by 10.
+
+123 ÷ 10 → Remainder 3.
+
+47 ÷ 10 → Remainder 7.
+
+3 × 7 = 21.
+
+21 ÷ 10 → Remainder 1.
+
+🟢 Answer = 1.
+
+### Shortcut 3: Remainder cannot equal the divisor
+
+When dividing by 7, possible remainders are:
+
+0, 1, 2, 3, 4, 5, 6.
+
+Never 7 or greater.
+
+---
+
+## 🔴 8. Common Mistakes to Avoid
+
+1. The remainder must always be smaller than the divisor.
+2. Do not confuse quotient with remainder.
+3. In multiplication questions, reduce the numbers before multiplying.
+4. If subtraction gives a negative remainder, add the divisor until the remainder is non-negative.
+5. Always check whether the question's MCQ options contain the correct answer.
+
+---
+
+## 📝 9. My Practice Test – 12 Questions
+
+🏆 **My fair result: 11/11 valid questions correct.**
+
+One question had no correct option, so it was excluded from scoring.
+
+| Question | My answer | Result |
+|---|---|---|
+| Q1 | 3 | 🟢 Correct |
+| Q2 | 3 | 🟢 Correct |
+| Q3 | 1 | 🟢 Correct |
+| Q4 | 0 | 🟢 Correct |
+| Q5 | 1 | 🟢 Correct |
+| Q6 | 1 | ⚠️ Defective question |
+| Q7 | 1 | 🟢 Correct |
+| Q8 | 2 | 🟢 Correct |
+| Q9 | 2 | 🟢 Correct |
+| Q10 | 8 | 🟢 Correct |
+| Q11 | 0 | 🟢 Correct |
+| Q12 | 0 | 🟢 Correct |
+
+### ⚠️ Important correction – Question 6
+
+The question was:
+
+Find the remainder when 23 × 24 is divided by 7.
+
+Correct calculation:
+
+23 ÷ 7 → Remainder 2.
+
+24 ÷ 7 → Remainder 3.
+
+2 × 3 = 6.
+
+🟢 Correct remainder = 6.
+
+The original options did not include 6. Therefore, this question was defective and was not counted against me.
+
+### ⭐ Question 9 note
+
+The correct remainder was 2, but the options contained 2 twice. My selected option was valid.
+
+---
+
+## 📌 10. Quick Revision Sheet
+
+| Concept | Remember |
+|---|---|
+| Division formula | Dividend = Divisor × Quotient + Remainder |
+| Remainder rule | 0 ≤ Remainder < Divisor |
+| Addition | Add the remainders |
+| Subtraction | Subtract and adjust if negative |
+| Multiplication | Multiply the remainders |
+| Powers | Calculate the power, then divide |
+| Completely divisible | Remainder = 0 |
+
+### ⭐ Most Important Formula
+
+**Dividend = Divisor × Quotient + Remainder**
+
+Example:
+
+29 = 6 × 4 + 5
+
+Here:
+- Dividend = 29
+- Divisor = 6
+- Quotient = 4
+- Remainder = 5
+
+---
+
+## 🎯 11. Final Learning Checklist
+
+- [x] Understand remainders.
+- [x] Learn the division formula.
+- [x] Solve addition remainder problems.
+- [x] Solve subtraction remainder problems.
+- [x] Solve multiplication remainder problems.
+- [x] Understand remainders in powers.
+- [x] Learn placement shortcuts.
+- [x] Complete the practice test.
+
+🏆 **My result: 11/11 valid questions correct!**
+
+🌟 Excellent work! Accuracy matters more than speed. Keep going, coder!
