@@ -1,0 +1,259 @@
+# 🔢 Number System – Topic 6: Unit Digit and Cyclicity
+
+> 🎯 **Goal:** Learn how to find the last digit of large powers quickly without calculating the entire number.
+
+---
+
+## 1. What is a Unit Digit?
+
+The **unit digit** is the last digit of a number.
+
+Examples:
+
+- 125 → Unit digit = 5
+- 438 → Unit digit = 8
+- 7,891 → Unit digit = 1
+
+💡 **Memory trick:** Unit digit = Last digit.
+
+## 2. What is Cyclicity?
+
+Cyclicity means a repeating pattern.
+
+When we calculate powers of a number, their unit digits repeat in a fixed pattern.
+
+Example: Powers of 2
+
+| Power | Value | Unit digit |
+|---|---:|---:|
+| 2¹ | 2 | 2 |
+| 2² | 4 | 4 |
+| 2³ | 8 | 8 |
+| 2⁴ | 16 | 6 |
+| 2⁵ | 32 | 2 |
+| 2⁶ | 64 | 4 |
+
+Pattern: **2, 4, 8, 6**
+
+After every 4 powers, the pattern repeats.
+
+This repeating pattern is called **cyclicity**.
+
+## 3. Important Unit Digit Cycles
+
+Memorise this table. It is very important for placement aptitude!
+
+| Last digit of base | Repeating unit digit cycle | Cycle length |
+|---|---|---:|
+| 0 | 0 | 1 |
+| 1 | 1 | 1 |
+| 2 | 2, 4, 8, 6 | 4 |
+| 3 | 3, 9, 7, 1 | 4 |
+| 4 | 4, 6 | 2 |
+| 5 | 5 | 1 |
+| 6 | 6 | 1 |
+| 7 | 7, 9, 3, 1 | 4 |
+| 8 | 8, 4, 2, 6 | 4 |
+| 9 | 9, 1 | 2 |
+
+⭐ **Important shortcut:**
+
+- Numbers ending in 0, 1, 5, 6 → Cycle length 1.
+- Numbers ending in 4, 9 → Cycle length 2.
+- Numbers ending in 2, 3, 7, 8 → Cycle length 4.
+
+## 4. Steps to Find the Unit Digit
+
+Follow these 4 steps:
+
+1. Look at the last digit of the base.
+2. Find its repeating cycle.
+3. Divide the exponent by the cycle length.
+4. Use the remainder to select the digit.
+
+### Important remainder rule
+
+- Remainder 1 → Choose the 1st digit.
+- Remainder 2 → Choose the 2nd digit.
+- Remainder 3 → Choose the 3rd digit.
+- Remainder 0 → Choose the last digit of the cycle.
+
+⚠️ Never choose the 0th digit. When the remainder is zero, choose the final digit in the cycle.
+
+## 5. Solved Examples
+
+### Example 1: Find the unit digit of 2²³.
+
+Step 1: Last digit = 2.
+
+Step 2: Cycle = 2, 4, 8, 6.
+
+Step 3: Cycle length = 4.
+
+Step 4: 23 ÷ 4 gives remainder 3.
+
+Step 5: Choose the 3rd digit.
+
+**Answer = 8**
+
+### Example 2: Find the unit digit of 7²⁰.
+
+Step 1: Last digit = 7.
+
+Step 2: Cycle = 7, 9, 3, 1.
+
+Step 3: Cycle length = 4.
+
+Step 4: 20 ÷ 4 gives remainder 0.
+
+Step 5: Choose the last digit of the cycle.
+
+**Answer = 1**
+
+### Example 3: Find the unit digit of 3¹⁴.
+
+Step 1: Last digit = 3.
+
+Step 2: Cycle = 3, 9, 7, 1.
+
+Step 3: Cycle length = 4.
+
+Step 4: 14 ÷ 4 gives remainder 2.
+
+Step 5: Choose the 2nd digit.
+
+**Answer = 9**
+
+### Example 4: Find the unit digit of 4¹².
+
+Cycle = 4, 6.
+
+12 ÷ 2 gives remainder 0.
+
+Choose the last digit of the cycle.
+
+**Answer = 6**
+
+### Example 5: Find the unit digit of 9¹⁸.
+
+Cycle = 9, 1.
+
+18 ÷ 2 gives remainder 0.
+
+Choose the last digit of the cycle.
+
+**Answer = 1**
+
+## 6. Special Shortcut Numbers
+
+These numbers have a cycle length of 1.
+
+| Number ending | Unit digit of any positive power |
+|---|---:|
+| 0 | 0 |
+| 1 | 1 |
+| 5 | 5 |
+| 6 | 6 |
+
+Examples:
+
+- 5²⁰ = Unit digit 5
+- 6¹⁰⁰ = Unit digit 6
+- 1⁵⁰ = Unit digit 1
+- 0⁹ = Unit digit 0
+
+## 7. Unit Digit of Multiplication
+
+When multiplication is involved:
+
+1. Find the unit digit of each power separately.
+2. Multiply those unit digits.
+3. Keep only the last digit of the result.
+
+### Example
+
+Find the unit digit of 2³ × 3².
+
+2³ = 8 → Unit digit = 8.
+
+3² = 9 → Unit digit = 9.
+
+8 × 9 = 72.
+
+**Answer = 2**
+
+## 8. Common Mistakes to Avoid
+
+❌ Mistake 1: Calculating the entire large power.
+
+✅ Find only the last digit and use its cycle.
+
+❌ Mistake 2: Choosing the first digit when the remainder is zero.
+
+✅ Remainder zero means choose the last digit of the cycle.
+
+❌ Mistake 3: Using the wrong cycle length.
+
+✅ Memorise the cycle table.
+
+❌ Mistake 4: Forgetting to take the last digit after multiplication.
+
+✅ For example, 8 × 9 = 72, so the unit digit is 2.
+
+## 9. My Practice Performance
+
+### Initial quiz
+
+- Total questions: 12
+- Correct answers: 9
+- Incorrect answers: 3
+- Score: **9/12**
+
+Concepts revised:
+
+- Selecting the correct position when the remainder is 3.
+- Handling remainder zero in cycles of length 2.
+- Handling remainder zero in cycles of length 4.
+
+### Targeted revision mini-test
+
+- Total questions: 3
+- Correct answers: 3
+- Incorrect answers: 0
+- Score: **3/3** 🎉
+
+**Final revision result: All 3 targeted questions correct!**
+
+## 10. Quick Revision Sheet
+
+| Situation | What to do |
+|---|---|
+| Find unit digit | Look at the last digit |
+| Find cyclicity | Identify the repeating pattern |
+| Find cycle position | Divide exponent by cycle length |
+| Remainder 0 | Select the last digit in the cycle |
+| Multiplication | Multiply unit digits and keep the last digit |
+
+### ⭐ Must Remember
+
+- Cycle length 1: 0, 1, 5, 6
+- Cycle length 2: 4, 9
+- Cycle length 4: 2, 3, 7, 8
+- Remainder zero = last digit of cycle.
+
+---
+
+## 11. Completion Checklist
+
+- [x] Understand unit digit.
+- [x] Understand cyclicity.
+- [x] Memorise all 10 cycles.
+- [x] Solve powers with large exponents.
+- [x] Handle remainder zero.
+- [x] Find unit digits in multiplication.
+- [x] Complete initial quiz.
+- [x] Complete targeted revision.
+
+**🎯 Topic 6 Completed: Unit Digit and Cyclicity**
+
+**Next Topic: Topic 7 – Factorials and Trailing Zeros** 🚀
