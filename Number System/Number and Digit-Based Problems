@@ -1,0 +1,226 @@
+
+# 🔢 Number System – Topic 8: Number and Digit-Based Problems
+
+## 1. Face Value and Place Value
+
+**Face Value:** The actual digit itself.
+
+**Place Value:** The value of a digit based on its position.
+
+Example: 572
+
+| Digit | Face Value | Place Value |
+|---|---:|---:|
+| 5 | 5 | 500 |
+| 7 | 7 | 70 |
+| 2 | 2 | 2 |
+
+## 2. Two-Digit Number Formation
+
+Let:
+- Tens digit = A
+- Units digit = B
+
+Original number = 10A + B
+
+Reversed number = 10B + A
+
+Example:
+
+A = 4, B = 7
+
+Original = 10 × 4 + 7 = 47
+
+Reverse = 10 × 7 + 4 = 74
+
+## 3. Three-Digit Number Formation
+
+Let:
+- Hundreds digit = A
+- Tens digit = B
+- Units digit = C
+
+Original number = 100A + 10B + C
+
+Reversed number = 100C + 10B + A
+
+Example:
+
+Original = 472
+
+Reverse = 274
+
+Remember: The middle digit remains in the same position.
+
+## 4. Important Formulas
+
+### Two-digit numbers
+
+Sum of digits:
+
+A + B
+
+Difference between original and reverse:
+
+9 × (A − B)
+
+Sum of original and reverse:
+
+11 × (A + B)
+
+### Three-digit numbers
+
+Difference between original and reverse:
+
+99 × (A − C)
+
+Sum of original and reverse:
+
+101 × (A + C) + 20 × B
+
+## 5. Finding Two Digits from Their Sum and Difference
+
+Larger digit:
+
+(Sum + Difference) ÷ 2
+
+Smaller digit:
+
+(Sum − Difference) ÷ 2
+
+Example:
+
+Sum = 12
+
+Difference = 4
+
+Larger digit = (12 + 4) ÷ 2 = 8
+
+Smaller digit = (12 − 4) ÷ 2 = 4
+
+## 6. Solved Examples
+
+### Example 1: Find a missing digit
+
+Digit sum = 15
+
+Hundreds digit = 6
+
+Tens digit = 5
+
+Units digit = 15 − 6 − 5 = 4
+
+Number = 654
+
+### Example 2: Find a number using digit relationships
+
+Hundreds digit is twice the units digit.
+
+Tens digit = 3
+
+Digit sum = 12
+
+Let units digit = C.
+
+2C + 3 + C = 12
+
+3C = 9
+
+C = 3
+
+Hundreds digit = 6
+
+Number = 633
+
+### Example 3: Difference between a number and its reverse
+
+Number = 825
+
+Reverse = 528
+
+Difference = 825 − 528 = 297
+
+Shortcut:
+
+99 × (8 − 5) = 297
+
+### Example 4: Find a two-digit number
+
+Digit sum = 11
+
+Number is 27 greater than its reverse.
+
+Digit difference = 27 ÷ 9 = 3
+
+Larger digit = (11 + 3) ÷ 2 = 7
+
+Smaller digit = (11 − 3) ÷ 2 = 4
+
+Number = 74
+
+## 7. Number Formation by Interchanging Digits
+
+Example:
+
+Original = 36
+
+Interchanged = 63
+
+Difference = 63 − 36 = 27
+
+## 8. Important Placement Shortcuts
+
+1. For a two-digit number, use 10A + B.
+2. For a three-digit number, use 100A + 10B + C.
+3. When reversing a number, read its digits from right to left.
+4. For two-digit number difference, divide the difference by 9.
+5. For three-digit number difference, divide the difference by 99.
+6. When digit sum and difference are given, use the larger/smaller digit formulas.
+7. Always verify that the calculated digits are integers from 0 to 9.
+8. The first digit of a two-digit or three-digit number cannot be zero.
+
+## 9. Common Mistakes
+
+- Confusing face value with place value.
+- Reversing digits incorrectly.
+- Forgetting that the middle digit stays the same in a three-digit reversal.
+- Using the wrong digit difference.
+- Forgetting that a leading zero does not create a valid three-digit number.
+- Not checking whether the given conditions have a valid digit solution.
+
+## 10. Final Revision Sheet
+
+| Concept | Formula |
+|---|---|
+| Two-digit number | 10A + B |
+| Reversed two-digit number | 10B + A |
+| Three-digit number | 100A + 10B + C |
+| Reversed three-digit number | 100C + 10B + A |
+| Two-digit difference | 9 × (A − B) |
+| Three-digit difference | 99 × (A − C) |
+| Two-digit sum with reverse | 11 × (A + B) |
+| Three-digit sum with reverse | 101 × (A + C) + 20 × B |
+| Larger digit | (Sum + Difference) ÷ 2 |
+| Smaller digit | (Sum − Difference) ÷ 2 |
+
+## 🏆 Practice Performance
+
+- Initial two-digit practice: 9/9 valid questions
+- Advanced two-digit practice: 10/10
+- Three-digit practice: 4/4 valid questions
+- Advanced digit test: 6/6
+- Final mixed test: 10/10 valid questions
+
+**Final result: 100% accuracy on the final test's valid questions.**
+
+## ✅ Topic Completion Checklist
+
+- [x] Face value and place value
+- [x] Two-digit number formation
+- [x] Three-digit number formation
+- [x] Reversing digits
+- [x] Digit sum and difference
+- [x] Finding missing digits
+- [x] Interchanging digits
+- [x] Placement-style problems
+- [x] Final mixed test
