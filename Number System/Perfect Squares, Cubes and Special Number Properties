@@ -1,0 +1,319 @@
+
+
+# 🔢 Number System – Topic 9
+## Perfect Squares, Cubes and Special Number Properties
+
+### 1. Perfect Squares
+
+A perfect square is a number obtained by multiplying an integer by itself.
+
+Examples:
+
+- 4 = 2 × 2 = 2²
+- 9 = 3 × 3 = 3²
+- 16 = 4 × 4 = 4²
+- 25 = 5 × 5 = 5²
+- 144 = 12 × 12 = 12²
+
+**Squares from 1 to 20**
+
+| Number | Square |
+|---:|---:|
+| 1 | 1 |
+| 2 | 4 |
+| 3 | 9 |
+| 4 | 16 |
+| 5 | 25 |
+| 6 | 36 |
+| 7 | 49 |
+| 8 | 64 |
+| 9 | 81 |
+| 10 | 100 |
+| 11 | 121 |
+| 12 | 144 |
+| 13 | 169 |
+| 14 | 196 |
+| 15 | 225 |
+| 16 | 256 |
+| 17 | 289 |
+| 18 | 324 |
+| 19 | 361 |
+| 20 | 400 |
+
+### Important properties
+
+1. A perfect square cannot end in 2, 3, 7 or 8.
+2. Every prime factor must have an even exponent.
+3. A perfect square has an even number of trailing zeros.
+4. Square of an even number is even.
+5. Square of an odd number is odd.
+
+Example:
+
+144 = 2⁴ × 3²
+
+Both exponents are even, so 144 is a perfect square.
+
+72 = 2³ × 3²
+
+The exponent of 2 is odd, so 72 is not a perfect square.
+
+---
+
+### 2. Perfect Cubes
+
+A perfect cube is obtained by multiplying a number three times.
+
+Examples:
+
+- 8 = 2 × 2 × 2 = 2³
+- 27 = 3 × 3 × 3 = 3³
+- 64 = 4 × 4 × 4 = 4³
+- 125 = 5 × 5 × 5 = 5³
+
+**Cubes from 1 to 15**
+
+| Number | Cube |
+|---:|---:|
+| 1 | 1 |
+| 2 | 8 |
+| 3 | 27 |
+| 4 | 64 |
+| 5 | 125 |
+| 6 | 216 |
+| 7 | 343 |
+| 8 | 512 |
+| 9 | 729 |
+| 10 | 1000 |
+| 11 | 1331 |
+| 12 | 1728 |
+| 13 | 2197 |
+| 14 | 2744 |
+| 15 | 3375 |
+
+**Important rule:** Every prime factor must have an exponent that is a multiple of 3.
+
+Example:
+
+216 = 2³ × 3³
+
+Therefore, 216 is a perfect cube.
+
+---
+
+### 3. Square Roots
+
+Square root means finding the number which, when multiplied by itself, gives the original number.
+
+Examples:
+
+- √25 = 5
+- √144 = 12
+- √625 = 25
+- √2025 = 45
+- √2401 = 49
+
+**Shortcut example:**
+
+√2025 = 45 because:
+
+45 × 45 = 2025.
+
+### 4. Cube Roots
+
+Cube root means finding the number which, when multiplied three times, gives the original number.
+
+Examples:
+
+- ∛8 = 2
+- ∛27 = 3
+- ∛216 = 6
+- ∛1728 = 12
+- ∛13824 = 24
+
+**Shortcut example:**
+
+∛13824 = 24 because:
+
+24 × 24 × 24 = 13824.
+
+### 5. Cube Last-Digit Cyclicity
+
+| Last digit of number | Last digit of its cube |
+|---:|---:|
+| 0 | 0 |
+| 1 | 1 |
+| 2 | 8 |
+| 3 | 7 |
+| 4 | 4 |
+| 5 | 5 |
+| 6 | 6 |
+| 7 | 3 |
+| 8 | 2 |
+| 9 | 9 |
+
+Example:
+
+If a perfect cube ends in 8, its cube root must end in 2.
+
+---
+
+### 6. Smallest Number to Multiply to Make a Perfect Square
+
+**Rule:** Make every prime factor's exponent even.
+
+Example: Find the smallest number to multiply 12 by to make a perfect square.
+
+12 = 2² × 3¹
+
+The exponent of 3 is odd.
+
+Multiply by 3:
+
+12 × 3 = 36 = 6².
+
+**Answer: 3**
+
+### 7. Smallest Number to Divide to Make a Perfect Square
+
+**Rule:** Remove the prime factors with odd exponents by dividing by them once.
+
+Example: Find the smallest number to divide 72 by to make a perfect square.
+
+72 = 2³ × 3²
+
+Divide by 2:
+
+72 ÷ 2 = 36 = 6².
+
+**Answer: 2**
+
+---
+
+### 8. Smallest Number to Multiply to Make a Perfect Cube
+
+**Rule:** Make every prime exponent a multiple of 3.
+
+Example: Find the smallest number to multiply 24 by to make a perfect cube.
+
+24 = 2³ × 3¹
+
+The exponent of 3 needs two more powers.
+
+Multiply by 3² = 9.
+
+24 × 9 = 216 = 6³.
+
+**Answer: 9**
+
+### 9. Smallest Number to Divide to Make a Perfect Cube
+
+**Rule:** Reduce each prime exponent to the nearest lower multiple of 3.
+
+Example: Find the smallest number to divide 108 by to make a perfect cube.
+
+108 = 2² × 3³
+
+Remove 2² = 4.
+
+108 ÷ 4 = 27 = 3³.
+
+**Answer: 4**
+
+---
+
+### 10. Consecutive Squares
+
+Consecutive squares are squares of consecutive natural numbers.
+
+Example:
+
+1² = 1  
+2² = 4  
+3² = 9  
+4² = 16  
+5² = 25
+
+**Important formula:**
+
+(n + 1)² − n² = 2n + 1
+
+Example:
+
+11² − 10² = 121 − 100 = 21.
+
+Using formula:
+
+2 × 10 + 1 = 21.
+
+### 11. Consecutive Cubes
+
+Examples:
+
+1³ = 1  
+2³ = 8  
+3³ = 27  
+4³ = 64  
+5³ = 125
+
+Difference between consecutive cubes:
+
+(n + 1)³ − n³
+
+Example:
+
+4³ − 3³ = 64 − 27 = 37.
+
+---
+
+## ⭐ Important Formulas – Quick Revision
+
+| Concept | Formula / Rule |
+|---|---|
+| Perfect square | All prime exponents even |
+| Perfect cube | All prime exponents multiples of 3 |
+| Multiply to make square | Multiply by odd-exponent prime factors |
+| Divide to make square | Divide by odd-exponent prime factors |
+| Multiply to make cube | Raise exponents to next multiple of 3 |
+| Divide to make cube | Reduce exponents to previous multiple of 3 |
+| Difference of squares | (n + 1)² − n² = 2n + 1 |
+| Difference of cubes | (n + 1)³ − n³ |
+
+## 🧠 Memory Tricks
+
+- Square = groups of 2.
+- Cube = groups of 3.
+- Odd exponent? Fix it for a square.
+- Exponent not divisible by 3? Fix it for a cube.
+- Memorise squares up to 20.
+- Memorise cubes up to 15.
+
+## 🏆 My Practice Results
+
+| Practice | Result |
+|---|---:|
+| Perfect squares lesson | 8/8 |
+| Perfect cubes lesson | 8/8 |
+| Roots practice | 5/8 |
+| Advanced mixed practice | 9/9 valid questions |
+| Final revision | 5/5 |
+
+*Note: Defective questions with no correct option were excluded from scoring.*
+
+## ✅ Topic 9 Completion Checklist
+
+- [x] Perfect squares
+- [x] Perfect cubes
+- [x] Square roots
+- [x] Cube roots
+- [x] Prime factorisation
+- [x] Smallest multiplier for squares and cubes
+- [x] Smallest divisor for squares and cubes
+- [x] Consecutive squares
+- [x] Consecutive cubes
+- [x] Advanced mixed practice
+
+**Topic 9 successfully completed! 🎉**
+
+Next topic: **Topic 10 – Number Systems and Different Bases.**
+
